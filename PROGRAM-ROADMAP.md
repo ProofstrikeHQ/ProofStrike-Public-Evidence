@@ -1,0 +1,11 @@
+# Zero-expense House of Light / HardPress evidence advancement — roadmap
+
+Adopted 24 December 2026. Goal: qualify precise, task-specific parameter-efficient superiority against strong matched baselines, if actually supported. $0 incremental spend; no promise of a scientific breakthrough.
+
+0. **Lock and mirror.** Preserve original author-published receipt text, hashes and exact claims; publish legitimately shareable protocols and paired data. Verify three distinct freely accessible public mirrors by independent byte readback. Current: public GitHub mirror available; remaining mirrors and complete protocols/paired data HOLD.
+1. **Internal hardening.** Bound the selective RL result (p=.123) as exploratory; post-hoc analysis cannot establish confirmation. Characterize MEDIA-007 audio regression and absolute compute/latency cost, including adverse outcomes. Keep exposed development results separate from prospective tests. Publish a versioned limitations analysis.
+2. **Independent examination.** Release an authorized, rights-cleared clean-room reproducibility specification and eligible inputs; two independent teams attempt reproduction. Retain successful, failed and unresolved attempts. No private implementation disclosure without separate authorization. Reproduction is not the same as new-data replication.
+3. **Expansion.** Preregister held-out public benchmarks, group split by source family, fixed resources and strong comparators. Measure paired success, false positives, latency/CPU/RAM, parameters and FLOPs where meaningful, and robustness across groups, distribution shift and adversarial scenarios.
+4. **Bounded claim escalation.** Only after the preceding gates: claim superiority on a specific task and metric if matched, preregistered independent results clear the stated practical threshold and uncertainty bounds without violating safety or resource constraints. If evidence weakens, downgrade the claim. No general AI superiority, world-record or novelty claim without appropriate comparative evidence.
+
+Gate dependencies are sequential. Parallel preparation is permitted; later-stage experimental execution is not enabled by Stage 0 publication. Every new record needs its own digest and actual source, with the original HOLD unchanged. No paid compute, paid promotion or private dataset uploads.
