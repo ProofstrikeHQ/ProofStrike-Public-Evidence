@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-24",
+  "stage_0": "HOLD_PENDING_COMPLETE_PROTOCOLS_AND_INDEPENDENT_MIRRORS",
+  "confirmed_independent_attempts": [],
+  "status": "No independent experimental reproduction is documented at this checkpoint.",
+  "entry_requirements": [
+    "independent examiner or team",
+    "source record and protocol version",
+    "exact held-out split and comparator",
+    "resource measurements",
+    "paired outcome table and uncertainty",
+    "adverse, failed and unresolved cases",
+    "artifact hashes",
+    "reproduction vs new-data replication distinction"
+  ],
+  "publication_boundary": "Do not include proprietary implementation, restricted data or personally identifying records; preserve all documented outcomes including negative results."
+}
