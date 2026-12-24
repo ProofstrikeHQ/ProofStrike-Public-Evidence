@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.0",
+  "document": "ProofStrike Zero-Expense Scientific Qualification — Stage 0 Canonical Manifest",
+  "date": "2026-12-24",
+  "stage": "0",
+  "authorization_scope": "Public evidence preservation, source verification, arithmetic review, readiness documentation only. No further execution, independent qualification, production promotion, private source disclosure, spending or external publishing.",
+  "incremental_budget_usd": 0,
+  "incremental_spend_usd": 0,
+  "source_compilation": {
+    "filename": "ProofStrike-Public-BPOP-Receipts-2026-12-24.json",
+    "bytes": 17857,
+    "sha256": "9d7821c51b442d4799cdc2dd68f3043e98edc63cf18e5b766cf007f415824835",
+    "status": "Existing independently re-observed public-comment compilation; underlying artifacts not accessed"
+  },
+  "charter": {
+    "filename": "ProofStrike-Zero-Expense-Charter-Stage-0-2026-12-24.md",
+    "bytes": 9316,
+    "sha256": "40fe53ba156ab8ff80af9d70bb211ed10d7fd8e1f6c77d29d1af0f565481c898"
+  },
+  "original_public_receipts": [
+    {
+      "source_url": "https://www.linkedin.com/feed/update/urn:li:activity:7541512262587555840/",
+      "evidence_class": "Author-published public BPOP comment; exact text re-observed during evidence pack compilation, no independent benchmark qualification",
+      "raw_published_json": "{\"study\":\"HOL-XVII-D\",\"dataset\":\"Evidence Inference\",\"endpoint\":\"Hit@3\",\"queries\":377,\"papers\":103,\"hits\":{\"fixed_fusion\":153,\"bm25\":162,\"supervised\":302,\"candidate\":305},\"paired\":{\"new_hits\":160,\"lost_hits\":8,\"paper_wins\":72,\"paper_losses\":3,\"ties\":28},\"paper_bootstrap\":{\"n\":10000,\"gain_pp\":39.68,\"ci95_pp\":[32.15,46.96],\"p\":0.00010},\"selective_rl_increment\":\"inconclusive (p=.123)\",\"sha256\":{\"master_receipt\":\"9911ed60b2a20544e7652147d60271d1e19b94c48027772c54d4eb93749aa40f\",\"ledger_csv\":\"78646c10cba8cbd554a62a6bd2fc3451bbb4b5b8d428019fe5775da61d893dcc\",\"results_json\":\"47c7449166f566abb06901f8a7caf0f580f0521bafe86b67e4c5f60166e0a324\"},\"qualification\":\"HOLD\"}",
+      "parsed_receipt": {
+        "study": "HOL-XVII-D",
+        "dataset": "Evidence Inference",
+        "endpoint": "Hit@3",
+        "queries": 377,
+        "papers": 103,
+        "hits": {
+          "fixed_fusion": 153,
+          "bm25": 162,
+          "supervised": 302,
+          "candidate": 305
+        },
+        "paired": {
+          "new_hits": 160,
+          "lost_hits": 8,
+          "paper_wins": 72,
+          "paper_losses": 3,
+          "ties": 28
+        },
+        "paper_bootstrap": {
+          "n": 10000,
+          "gain_pp": 39.68,
+          "ci95_pp": [
+            32.15,
+            46.96
+          ],
+          "p": 0.0001
+        },
+        "selective_rl_increment": "inconclusive (p=.123)",
+        "sha256": {
+          "master_receipt": "9911ed60b2a20544e7652147d60271d1e19b94c48027772c54d4eb93749aa40f",
+          "ledger_csv": "78646c10cba8cbd554a62a6bd2fc3451bbb4b5b8d428019fe5775da61d893dcc",
+          "results_json": "47c7449166f566abb06901f8a7caf0f580f0521bafe86b67e4c5f60166e0a324"
+        },
+        "qualification": "HOLD"
+      },
+      "raw_public_receipt_text_utf8_bytes": 665,
+      "raw_public_receipt_text_sha256": "d029f66439a2e345f6c86bc2c22dc42f41c5c71fb6f6bc5f716ddecf272a09b0",
+      "original_underlying_artifact_sha256_as_published": {
+        "master_receipt": "9911ed60b2a20544e7652147d60271d1e19b94c48027772c54d4eb93749aa40f",
+        "ledger_csv": "78646c10cba8cbd554a62a6bd2fc3451bbb4b5b8d428019fe5775da61d893dcc",
+        "results_json": "47c7449166f566abb06901f8a7caf0f580f0521bafe86b67e4c5f60166e0a324"
+      },
+      "underlying_artifact_bytes_available": false,
+      "underlying_artifact_hashes_verified": false,
+      "qualification": "HOLD",
+      "interpretation": {
+        "author_reported_scope": "Evidence Inference dataset, 377 queries grouped by 103 papers. Hit@3; fixed fusion and supervised comparisons, not independent replication.",
+        "source_paper": "https://aclanthology.org/2020.bionlp-1.13/",
+        "arithmetic_summary": {
+          "candidate_hit_rate_pct": 80.9,
+          "fixed_fusion_hit_rate_pct": 40.58,
+          "direct_query_level_gain_pp": 40.32,
+          "distinct_paper_bootstrap_gain_pp": 39.68
+        },
+        "limitations": "Paper bootstrap and direct query-level difference are different aggregations. Selective-RL increment inconclusive (p=.123). No general AI superiority or unmatched competitor comparison; independent qualification HOLD."
+      }
+    },
+    {
+      "source_url": "https://www.linkedin.com/feed/update/urn:li:activity:7541517720274755584/",
+      "evidence_class": "Author-published public BPOP comment; exact text re-observed during evidence pack compilation, no independent benchmark qualification",
+      "raw_published_json": "{\"study_date\":\"2026-11-22\",\"audit_date\":\"2026-12-23\",\"metric\":\"retrospective evidence-quality rubric\",\"overall\":{\"before\":42,\"after\":88,\"gain_pp\":46,\"relative_pct\":109.5238},\"pairs\":15,\"score_sums\":{\"before\":637,\"initial_after\":1325,\"after_downgrade\":1286},\"relative_pct\":{\"initial_mean\":108.0063,\"downgrade_retained\":101.8838},\"sha256\":{\"archive\":\"e70bae0d91b8c87ffb2688c7948eb7641d555576231d12339f89c93e20f88b68\",\"original_ratings_member\":\"b1963d9a5a186efdcd043fdc3a30949904fa9d437b30776618d32821dc772b36\",\"scores_csv\":\"6b9a831cd3a8ab27e409231010fb1e2ad6b40a50142e8618c7820aee5359ea77\",\"analysis_md\":\"7237acd1923eaed157afc25386d952509617b4aacc7f80ddbfde2be58cc44217\"},\"independent_qualification\":\"HOLD\"}",
+      "parsed_receipt": {
+        "study_date": "2026-11-22",
+        "audit_date": "2026-12-23",
+        "metric": "retrospective evidence-quality rubric",
+        "overall": {
+          "before": 42,
+          "after": 88,
+          "gain_pp": 46,
+          "relative_pct": 109.5238
+        },
+        "pairs": 15,
+        "score_sums": {
+          "before": 637,
+          "initial_after": 1325,
+          "after_downgrade": 1286
+        },
+        "relative_pct": {
+          "initial_mean": 108.0063,
+          "downgrade_retained": 101.8838
+        },
+        "sha256": {
+          "archive": "e70bae0d91b8c87ffb2688c7948eb7641d555576231d12339f89c93e20f88b68",
+          "original_ratings_member": "b1963d9a5a186efdcd043fdc3a30949904fa9d437b30776618d32821dc772b36",
+          "scores_csv": "6b9a831cd3a8ab27e409231010fb1e2ad6b40a50142e8618c7820aee5359ea77",
+          "analysis_md": "7237acd1923eaed157afc25386d952509617b4aacc7f80ddbfde2be58cc44217"
+        },
+        "independent_qualification": "HOLD"
+      },
+      "raw_public_receipt_text_utf8_bytes": 705,
+      "raw_public_receipt_text_sha256": "b6c7480f330e3c2296a51d56a01da0f39c5baa5713678d886f44256015bdab37",
+      "original_underlying_artifact_sha256_as_published": {
+        "archive": "e70bae0d91b8c87ffb2688c7948eb7641d555576231d12339f89c93e20f88b68",
+        "original_ratings_member": "b1963d9a5a186efdcd043fdc3a30949904fa9d437b30776618d32821dc772b36",
+        "scores_csv": "6b9a831cd3a8ab27e409231010fb1e2ad6b40a50142e8618c7820aee5359ea77",
+        "analysis_md": "7237acd1923eaed157afc25386d952509617b4aacc7f80ddbfde2be58cc44217"
+      },
+      "underlying_artifact_bytes_available": false,
+      "underlying_artifact_hashes_verified": false,
+      "qualification": "HOLD",
+      "interpretation": {
+        "author_reported_scope": "Historical rubric recalculation, paired evidence-quality ratings, 15 pairs.",
+        "limitations": "Retrospective evidence-quality rubric; no untreated control or validated ratio scale. Overall relative percent and computed mean-relative percent are distinct reported measurements; neither supports causal productivity or general model capability. Independent qualification HOLD."
+      }
+    },
+    {
+      "source_url": "https://www.linkedin.com/feed/update/urn:li:activity:7541519990152163328/",
+      "evidence_class": "Author-published public BPOP comment; exact text re-observed during evidence pack compilation, no independent benchmark qualification",
+      "raw_published_json": "{\"study\":\"HOUSE OF LIGHT MEDIA-007\",\"metric\":\"correct forwarded source; video temporal IoU >= 0.5\",\"present\":144,\"absent\":48,\"distinct_sources_per_modality\":12,\"transforms_per_original\":4,\"conventional\":{\"image\":17,\"video\":36,\"audio\":16,\"total\":69},\"candidate\":{\"image\":48,\"video\":41,\"audio\":14,\"total\":103},\"net_gain\":34,\"relative_gain_pct\":49.28,\"gain_pp\":23.61,\"absent_alerts_both\":0,\"candidate_misses\":41,\"incorrect_video_intervals\":2,\"cpu_ratio\":3.49,\"sha256\":{\"receipt_json\":\"71b4a1293ee4cb697a232af506af9e1dd23c5e423fd01d4335f9d4eea8dccc67\",\"metrics_csv\":\"1bc9445858f3ae7e1b062726b0167aaa1ac28182a918ef2b9f934f17fafdddea\",\"report_md\":\"b32aed478aa2bdf327435afee8d95d151b9982e10e6e2d425390085ef6aee5f3\",\"ledger_csv\":\"bff6f97b513c4464a5493e000d32e47db549e23b3120031d9c1efca8dcccd87d\"},\"independent_qualification\":\"HOLD\"}",
+      "parsed_receipt": {
+        "study": "HOUSE OF LIGHT MEDIA-007",
+        "metric": "correct forwarded source; video temporal IoU >= 0.5",
+        "present": 144,
+        "absent": 48,
+        "distinct_sources_per_modality": 12,
+        "transforms_per_original": 4,
+        "conventional": {
+          "image": 17,
+          "video": 36,
+          "audio": 16,
+          "total": 69
+        },
+        "candidate": {
+          "image": 48,
+          "video": 41,
+          "audio": 14,
+          "total": 103
+        },
+        "net_gain": 34,
+        "relative_gain_pct": 49.28,
+        "gain_pp": 23.61,
+        "absent_alerts_both": 0,
+        "candidate_misses": 41,
+        "incorrect_video_intervals": 2,
+        "cpu_ratio": 3.49,
+        "sha256": {
+          "receipt_json": "71b4a1293ee4cb697a232af506af9e1dd23c5e423fd01d4335f9d4eea8dccc67",
+          "metrics_csv": "1bc9445858f3ae7e1b062726b0167aaa1ac28182a918ef2b9f934f17fafdddea",
+          "report_md": "b32aed478aa2bdf327435afee8d95d151b9982e10e6e2d425390085ef6aee5f3",
+          "ledger_csv": "bff6f97b513c4464a5493e000d32e47db549e23b3120031d9c1efca8dcccd87d"
+        },
+        "independent_qualification": "HOLD"
+      },
+      "raw_public_receipt_text_utf8_bytes": 824,
+      "raw_public_receipt_text_sha256": "de558e400f03aad41e39c520d2d6d0f171c654d84d0cfb6d9e3a6b48f385bda2",
+      "original_underlying_artifact_sha256_as_published": {
+        "receipt_json": "71b4a1293ee4cb697a232af506af9e1dd23c5e423fd01d4335f9d4eea8dccc67",
+        "metrics_csv": "1bc9445858f3ae7e1b062726b0167aaa1ac28182a918ef2b9f934f17fafdddea",
+        "report_md": "b32aed478aa2bdf327435afee8d95d151b9982e10e6e2d425390085ef6aee5f3",
+        "ledger_csv": "bff6f97b513c4464a5493e000d32e47db549e23b3120031d9c1efca8dcccd87d"
+      },
+      "underlying_artifact_bytes_available": false,
+      "underlying_artifact_hashes_verified": false,
+      "qualification": "HOLD",
+      "interpretation": {
+        "author_reported_scope": "Local rights-documented transformed copies, 144 present and 48 absent; 12 distinct sources per modality, 4 transforms per original; video correctness requires temporal IoU >=0.5.",
+        "arithmetic_summary": {
+          "candidate_hit_rate_pct": 71.53,
+          "conventional_hit_rate_pct": 47.92,
+          "audio_net_change": -2,
+          "image_net_change": 31,
+          "video_net_change": 5
+        },
+        "limitations": "Correlated queries, different forwarding rules, one workstation, two incorrect video intervals, CPU ratio 3.49× and audio regression; absent-alert count does not establish a field false-positive rate. Independent qualification HOLD."
+      }
+    }
+  ],
+  "public_corroborating_evidence_summaries": [
+    {
+      "title": "ProofStrike media forensics: two comparisons over known synthetic development checks",
+      "classification": "First-party published research summary; known synthetic development data, reconstructed synthetic inputs and recorded observations; not independent.",
+      "source_urls": [
+        "https://proofstrike.io/insights/when-the-score-stood-still/",
+        "https://proofstrike.io/insights/understanding-118-percent-improvement/",
+        "https://proofstrike.io/insights/what-a-perfect-development-score-leaves-open/",
+        "https://proofstrike.io/insights/examination/summary.pdf"
+      ],
+      "early_pair": {
+        "checks": 24,
+        "earlier_passes": 11,
+        "later_passes": 11,
+        "shared_passes": 5,
+        "gained": 6,
+        "lost": 6,
+        "shared_misses": 7,
+        "changed_outcomes": 12
+      },
+      "later_pair": {
+        "checks": 24,
+        "reference_passes": 11,
+        "revised_passes": 24,
+        "reference_pass_rate_pct": 45.83,
+        "revised_pass_rate_pct": 100,
+        "additional_passes": 13,
+        "lost_reference_passes": 0,
+        "percentage_point_growth": 54.17,
+        "relative_pass_count_growth_pct": 118.18
+      },
+      "separate_interrupted_evaluation": {
+        "planned_checks": 96,
+        "planned_sources": 12,
+        "recorded_checks": 5,
+        "recorded_sources": 1,
+        "unknown_checks": 91,
+        "included_in_development_comparison": false,
+        "estimate_supported": false
+      },
+      "limitations": "No full image-process rerun, independent replication, training or general AI ability claim, competitor comparison, component causal attribution, field accuracy, or production reliability."
+    },
+    {
+      "title": "ProofStrike December 8, 2026 Lighthouse public website audit",
+      "classification": "First-party, controlled public-site lab assessment; scorecard visible on the public site; raw individual reports not retrieved in this compilation.",
+      "source_urls": [
+        "https://proofstrike.io/performance/2026-12-08-lighthouse-69-pages/",
+        "https://proofstrike.io/performance/",
+        "https://proofstrike.io/insights/proofstrike-64-pages-perfect-lighthouse/"
+      ],
+      "published_download_links": [
+        "https://proofstrike.io/performance/lighthouse-scorecard-2026-12-08.csv",
+        "https://proofstrike.io/performance/verify-december-scorecard.py"
+      ],
+      "date": "2026-12-08",
+      "lighthouse_version": "13.6.0",
+      "public_pages": 69,
+      "mobile_runs_per_page": 3,
+      "desktop_runs_per_page": 3,
+      "total_runs": 414,
+      "four_category_perfect_runs": 402,
+      "four_category_perfect_rate_pct": 97.1,
+      "pages_perfect_all_six_runs": 64,
+      "accessibility_100_runs": 414,
+      "seo_100_runs": 414,
+      "performance_below_100_runs": 12,
+      "best_practices_below_100_runs": 9,
+      "homepage_perfect_runs": 0,
+      "homepage_total_runs": 6,
+      "slowest_mobile_homepage_tbt_ms": 1350,
+      "october_comparison": {
+        "retained_runs": 186,
+        "retained_perfect_runs": 185,
+        "public_pages": 31,
+        "perfect_all_six_pages": 30,
+        "broader_campaign_reported_total": 192,
+        "broader_campaign_reported_perfect": 190
+      },
+      "limitations": "Published CSV and verifier URLs were identified on the source page; downloads were not available via the lookup tool, and individual Lighthouse report bytes/digests were not checked. Lab test of public pages only, not field performance, signed-in app, accessibility conformance, global record, Google certification, or production readiness."
+    },
+    {
+      "title": "ProofStrike candidate recovery and exact-file verification",
+      "classification": "First-party published local synthetic qualification.",
+      "source_urls": [
+        "https://proofstrike.io/chase-gaskins/build-journal/watermark-candidate-boundary/"
+      ],
+      "synthetic_holdout": {
+        "wrong_candidates": 0,
+        "queries_per_method": 96,
+        "one_sided_95pct_upper_bound_false_candidate_rate_pct": 3.072
+      },
+      "observed_copied_mark_behavior": "Copied signals can lead to a possible record, but altered bytes remained unverified; exact-file and applicable signed-file checks stay distinct.",
+      "limitations": "No real-world error rate, ownership or infringement determination, C2PA trust qualification, market leadership or product release."
+    },
+    {
+      "title": "ProofStrike Originals synthetic archive and cold restore milestones",
+      "classification": "First-party local synthetic test records.",
+      "source_urls": [
+        "https://proofstrike.io/milestones/",
+        "https://proofstrike.io/company/technical-foundation/"
+      ],
+      "synthetic_archive": {
+        "regression_tests_passed": 58,
+        "retained_bytes_matched": true,
+        "development_signature_verified_against_pilot_public_key": true,
+        "repeat_issuance_same_receipt": true,
+        "archive_excluded_from_visual_discovery_inventory": true
+      },
+      "synthetic_case_restore": {
+        "case_and_receipt_digest_matched": true,
+        "manual_room_rendered": true,
+        "automated_protection_areas_rendered": 7,
+        "send_remained_unavailable": true,
+        "notice_delivery_billing_events": 0
+      },
+      "limitations": "No trusted timestamp, production signer, legal registration, production authorization or live provider qualification. The actual local receipt and run records are retained privately, not included. C2PA/IPTC broader qualification remains roadmap; published technical foundation identifies pre-revenue and staged access."
+    },
+    {
+      "title": "HardPress CN public assurance review",
+      "classification": "First-party published summary of a private assurance package; bounded observed contribution.",
+      "source_urls": [
+        "https://proofstrike.io/chase-gaskins/research/"
+      ],
+      "confirmed_findings": 33,
+      "first_surfaced_by_CN": 4,
+      "CN_assisted_verifications": 16,
+      "fixed_rechecked_locally": 19,
+      "confirmed_open": 14,
+      "broad_sweep": {
+        "passed": 381,
+        "failed": 10,
+        "skipped": 6
+      },
+      "limitations": "Causal lift not established; no production readiness, independent qualification, or general AI claim. Source artifacts are held privately, and no private source code or evidence is included."
+    },
+    {
+      "title": "Independent contextual comparison, not a matched benchmark",
+      "classification": "Third-party published observational sample.",
+      "source_urls": [
+        "https://palmprojects.com/research/agency-speed-study/"
+      ],
+      "date": "2026-10-11",
+      "analyzed_US_agency_homepages": 1137,
+      "perfect_all_four": 0,
+      "perfect_three_of_four": 28,
+      "mobile_runs_per_homepage": 1,
+      "lighthouse_version": "13.5.0",
+      "limitations": "Different dates, Lighthouse version, sampling unit and device conditions. No direct matched inference, global rank, or probabilistic claim about ProofStrike."
+    }
+  ],
+  "integrity_limits": [
+    "Do not equate validation of published JSON formatting, arithmetic or digest syntax with verification of underlying artifact bytes.",
+    "No claims of independently established superiority, world records, production readiness, commercial success or field generalization are inferred.",
+    "Media provenance/candidate recovery is distinct from exact-file identity and cryptographic trust; neither establishes legal ownership, consent, or infringement.",
+    "The first-party public pages and posted JSONs provide a record for scrutiny; qualification HOLD remains in the original data.",
+    "Raw public receipt digest is SHA-256 of the exact UTF-8 posted text, not verification of underlying private artifact bytes.",
+    "No exact unpublished protocol or paired tables were inferred or created."
+  ],
+  "coverage_gaps": [
+    {
+      "lane": "HOL-XVII-D",
+      "missing_or_not_publicly_supplied": [
+        "Underlying receipt/ledger/results bytes",
+        "Full frozen protocol",
+        "Question-level paired predictions/ground truth and paper-grouped table",
+        "Exact reference/baseline resource configuration"
+      ],
+      "disposition": "HOLD"
+    },
+    {
+      "lane": "HardPress CN",
+      "missing_or_not_publicly_supplied": [
+        "Underlying archive/ratings/scores/analysis bytes",
+        "Full validated scoring rubric and paired ratings table",
+        "Untreated matched comparator and independent adjudication"
+      ],
+      "disposition": "HOLD"
+    },
+    {
+      "lane": "HOUSE OF LIGHT MEDIA-007",
+      "missing_or_not_publicly_supplied": [
+        "Underlying receipt/metrics/report/ledger bytes",
+        "Rights-documented source and transform manifest",
+        "Paired outcomes per sample and executable protocol",
+        "Matched forwarding/resource baseline and independent adjudication"
+      ],
+      "disposition": "HOLD"
+    }
+  ],
+  "stage_0_gate_results": [
+    {
+      "gate": "G0.1",
+      "status": "PASS",
+      "reason": "3 exact public original sources verified in prior compilation"
+    },
+    {
+      "gate": "G0.2",
+      "status": "PASS",
+      "reason": "3 byte-preserved raw texts, independent UTF-8 hashes, parsed equality and 11 exact embedded SHA-256 fields"
+    },
+    {
+      "gate": "G0.3",
+      "status": "PASS",
+      "reason": "Prior integer arithmetic and rounded comparisons validated"
+    },
+    {
+      "gate": "G0.4",
+      "status": "PASS",
+      "reason": "Adverse, unknown and negative observations retained"
+    },
+    {
+      "gate": "G0.5",
+      "status": "HOLD",
+      "reason": "Full protocol and paired tables not publicly supplied"
+    },
+    {
+      "gate": "G0.6",
+      "status": "HOLD",
+      "reason": "Underlying private artifact bytes not publicly supplied or verified"
+    },
+    {
+      "gate": "G0.7",
+      "status": "HOLD",
+      "reason": "Independent qualification and replication not performed"
+    },
+    {
+      "gate": "G0.8",
+      "status": "HOLD",
+      "reason": "No authorization for production or external publication in this stage"
+    }
+  ],
+  "final_disposition": "Stage 0 public documentation and preservation complete; independent scientific qualification HOLD; production authorization not established.",
+  "next_action": "Obtain authorized protocol, eligible source data and paired tables; preregister frozen matched baseline and independent examiner before any new run; $0 incremental budget; separate authorization required.",
+  "external_publication_performed": false
+}
